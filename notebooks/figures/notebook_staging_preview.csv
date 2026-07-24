@@ -1,0 +1,201 @@
+record_id,job_title_raw,role_family,country,city,experience_level,work_year,salary_usd,salary_inr,remote_ratio,company_size,employment_type,data_source,measurement_type,remote_status,is_salary_outlier
+1,Head of Data,Data/Analytics Leadership,US,Unspecified,Executive,2025,348516.0,30146634.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+2,Head of Data,Data/Analytics Leadership,US,Unspecified,Executive,2025,232344.0,20097756.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+3,Data Scientist,Data Scientist,US,Unspecified,Senior,2025,145400.0,12577100.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+4,Data Scientist,Data Scientist,US,Unspecified,Senior,2025,81600.0,7058400.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+5,Engineer,Other,US,Unspecified,Mid-level,2025,160000.0,13840000.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+6,Engineer,Other,US,Unspecified,Mid-level,2025,140000.0,12110000.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+7,AI Product Lead,AI Engineer,US,Unspecified,Senior,2025,175000.0,15137500.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+8,AI Product Lead,AI Engineer,US,Unspecified,Senior,2025,152900.0,13225850.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+9,AI Engineer,AI Engineer,US,Unspecified,Senior,2025,97900.0,8468350.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+10,AI Engineer,AI Engineer,US,Unspecified,Senior,2025,89900.0,7776350.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+11,Business Intelligence Engineer,BI Analyst/Developer,US,Unspecified,Senior,2025,180500.0,15613250.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+12,Business Intelligence Engineer,BI Analyst/Developer,US,Unspecified,Senior,2025,113000.0,9774500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+13,Manager,Data/Analytics Leadership,US,Unspecified,Senior,2025,230000.0,19895000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+14,Manager,Data/Analytics Leadership,US,Unspecified,Senior,2025,121000.0,10466500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+15,Computer Vision Engineer,ML Engineer,US,Unspecified,Senior,2025,250000.0,21625000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+16,Computer Vision Engineer,ML Engineer,US,Unspecified,Senior,2025,220000.0,19030000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+17,AI Engineer,AI Engineer,US,Unspecified,Mid-level,2025,200000.0,17300000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+18,AI Engineer,AI Engineer,US,Unspecified,Mid-level,2025,145000.0,12542500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+19,AI Engineer,AI Engineer,US,Unspecified,Mid-level,2025,265000.0,22922500.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+20,AI Engineer,AI Engineer,US,Unspecified,Mid-level,2025,175000.0,15137500.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+21,Data Management,Other,US,Unspecified,Executive,2025,219800.0,19012700.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+22,Data Management,Other,US,Unspecified,Executive,2025,179500.0,15526750.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+23,Product Manager,Product Analytics,US,Unspecified,Senior,2025,207000.0,17905500.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+24,Product Manager,Product Analytics,US,Unspecified,Senior,2025,144200.0,12473300.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+25,Data Engineer,Data Engineer,US,Unspecified,Senior,2025,200000.0,17300000.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+26,Data Engineer,Data Engineer,US,Unspecified,Senior,2025,106200.0,9186300.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+27,Data Engineer,Data Engineer,US,Unspecified,Senior,2025,195300.0,16893450.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+28,Data Engineer,Data Engineer,US,Unspecified,Senior,2025,149000.0,12888500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+29,Data Engineer,Data Engineer,US,Unspecified,Mid-level,2025,183300.0,15855450.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+30,Data Engineer,Data Engineer,US,Unspecified,Mid-level,2025,117000.0,10120500.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+31,Data Engineer,Data Engineer,US,Unspecified,Senior,2025,213850.0,18498025.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+32,Data Engineer,Data Engineer,US,Unspecified,Senior,2025,136800.0,11833200.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+33,Data Engineer,Data Engineer,US,Unspecified,Senior,2025,146550.0,12676575.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+34,Data Engineer,Data Engineer,US,Unspecified,Senior,2025,101200.0,8753800.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+35,Data Engineer,Data Engineer,US,Unspecified,Senior,2025,200700.0,17360550.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+36,Data Engineer,Data Engineer,US,Unspecified,Senior,2025,175800.0,15206700.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+37,Data Engineer,Data Engineer,US,Unspecified,Executive,2025,275000.0,23787500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+38,Data Engineer,Data Engineer,US,Unspecified,Executive,2025,195000.0,16867500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+39,Data Engineer,Data Engineer,US,Unspecified,Senior,2025,155000.0,13407500.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+40,Data Engineer,Data Engineer,US,Unspecified,Senior,2025,93000.0,8044500.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+41,Engineer,Other,US,Unspecified,Senior,2025,215000.0,18597500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+42,Engineer,Other,US,Unspecified,Senior,2025,200000.0,17300000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+43,Product Manager,Product Analytics,US,Unspecified,Senior,2025,140000.0,12110000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+44,Product Manager,Product Analytics,US,Unspecified,Senior,2025,110000.0,9515000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+45,Machine Learning Engineer,ML Engineer,US,Unspecified,Senior,2025,223000.0,19289500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+46,Machine Learning Engineer,ML Engineer,US,Unspecified,Senior,2025,191000.0,16521500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+47,Machine Learning Engineer,ML Engineer,US,Unspecified,Senior,2025,210000.0,18165000.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+48,Machine Learning Engineer,ML Engineer,US,Unspecified,Senior,2025,106200.0,9186300.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+49,Engineer,Other,US,Unspecified,Senior,2025,350000.0,30275000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+50,Engineer,Other,US,Unspecified,Senior,2025,300000.0,25950000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+51,Machine Learning Engineer,ML Engineer,US,Unspecified,Mid-level,2025,150250.0,12996625.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+52,Machine Learning Engineer,ML Engineer,US,Unspecified,Mid-level,2025,120000.0,10380000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+53,Machine Learning Engineer,ML Engineer,US,Unspecified,Mid-level,2025,175000.0,15137500.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+54,Machine Learning Engineer,ML Engineer,US,Unspecified,Mid-level,2025,130000.0,11245000.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+55,Machine Learning Engineer,ML Engineer,US,Unspecified,Senior,2025,331200.0,28648800.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+56,Machine Learning Engineer,ML Engineer,US,Unspecified,Senior,2025,163000.0,14099500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+57,Machine Learning Engineer,ML Engineer,US,Unspecified,Senior,2025,240000.0,20760000.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+58,Machine Learning Engineer,ML Engineer,US,Unspecified,Senior,2025,200000.0,17300000.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+59,Machine Learning Engineer,ML Engineer,US,Unspecified,Mid-level,2025,140000.0,12110000.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+60,Machine Learning Engineer,ML Engineer,US,Unspecified,Mid-level,2025,117000.0,10120500.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+61,Software Engineer,Other,US,Unspecified,Senior,2025,200000.0,17300000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+62,Software Engineer,Other,US,Unspecified,Senior,2025,170000.0,14705000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+63,Machine Learning Engineer,ML Engineer,US,Unspecified,Senior,2025,153738.0,13298337.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+64,Machine Learning Engineer,ML Engineer,US,Unspecified,Senior,2025,107617.0,9308870.5,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+65,Data Scientist,Data Scientist,US,Unspecified,Senior,2025,235400.0,20362100.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+66,Data Scientist,Data Scientist,US,Unspecified,Senior,2025,213146.0,18437129.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+67,Data Scientist,Data Scientist,CA,Unspecified,Senior,2025,166000.0,14359000.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+68,Data Scientist,Data Scientist,CA,Unspecified,Senior,2025,103000.0,8909500.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+69,Data Scientist,Data Scientist,US,Unspecified,Senior,2025,217000.0,18770500.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+70,Data Scientist,Data Scientist,US,Unspecified,Senior,2025,127000.0,10985500.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+71,Data Scientist,Data Scientist,US,Unspecified,Senior,2025,335720.0,29039780.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+72,Data Scientist,Data Scientist,US,Unspecified,Senior,2025,163064.0,14105036.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+73,Data Scientist,Data Scientist,US,Unspecified,Senior,2025,110000.0,9515000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+74,Data Scientist,Data Scientist,US,Unspecified,Senior,2025,85000.0,7352500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+75,Data Scientist,Data Scientist,US,Unspecified,Mid-level,2025,75000.0,6487500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+76,Data Scientist,Data Scientist,US,Unspecified,Mid-level,2025,65250.0,5644125.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+77,Data Scientist,Data Scientist,US,Unspecified,Senior,2025,120000.0,10380000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+78,Data Scientist,Data Scientist,US,Unspecified,Senior,2025,100000.0,8650000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+79,Data Scientist,Data Scientist,US,Unspecified,Mid-level,2025,142000.0,12283000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+80,Data Scientist,Data Scientist,US,Unspecified,Mid-level,2025,99336.0,8592564.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+81,Data Scientist,Data Scientist,US,Unspecified,Senior,2025,115350.0,9977775.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+82,Data Scientist,Data Scientist,US,Unspecified,Senior,2025,88300.0,7637950.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+83,Data Scientist,Data Scientist,US,Unspecified,Mid-level,2025,166700.0,14419550.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+84,Data Scientist,Data Scientist,US,Unspecified,Mid-level,2025,101100.0,8745150.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+85,Data Analyst,Data Analyst,US,Unspecified,Mid-level,2025,136800.0,11833200.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+86,Data Analyst,Data Analyst,US,Unspecified,Mid-level,2025,79500.0,6876750.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+87,Engineer,Other,US,Unspecified,Senior,2025,183000.0,15829500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+88,Engineer,Other,US,Unspecified,Senior,2025,125000.0,10812500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+89,Research Scientist,Data Scientist,US,Unspecified,Mid-level,2025,112003.0,9688259.5,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+90,Research Scientist,Data Scientist,US,Unspecified,Mid-level,2025,81456.0,7045944.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+91,AI Engineer,AI Engineer,US,Unspecified,Senior,2025,239000.0,20673500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+92,AI Engineer,AI Engineer,US,Unspecified,Senior,2025,196000.0,16954000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+93,AI Engineer,AI Engineer,US,Unspecified,Senior,2025,266000.0,23009000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+94,AI Engineer,AI Engineer,US,Unspecified,Senior,2025,218000.0,18857000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+95,AI Engineer,AI Engineer,US,Unspecified,Senior,2025,212000.0,18338000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+96,AI Engineer,AI Engineer,US,Unspecified,Senior,2025,174000.0,15051000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+97,Developer,Other,US,Unspecified,Senior,2025,170000.0,14705000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+98,Developer,Other,US,Unspecified,Senior,2025,48000.0,4152000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+99,Data Analyst,Data Analyst,US,Unspecified,Senior,2025,119681.0,10352406.5,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+100,Data Analyst,Data Analyst,US,Unspecified,Senior,2025,72534.0,6274191.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+101,Data Analyst,Data Analyst,US,Unspecified,Senior,2025,218500.0,18900250.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+102,Data Analyst,Data Analyst,US,Unspecified,Senior,2025,105000.0,9082500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+103,Data Analyst,Data Analyst,US,Unspecified,Mid-level,2025,162800.0,14082200.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+104,Data Analyst,Data Analyst,US,Unspecified,Mid-level,2025,97700.0,8451050.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+105,Data Analyst,Data Analyst,US,Unspecified,Mid-level,2025,62000.0,5363000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+106,Data Analyst,Data Analyst,US,Unspecified,Mid-level,2025,44000.0,3806000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+107,Manager,Data/Analytics Leadership,US,Unspecified,Mid-level,2025,64480.0,5577520.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+108,Manager,Data/Analytics Leadership,US,Unspecified,Mid-level,2025,50162.0,4339013.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+109,Data Analyst,Data Analyst,US,Unspecified,Mid-level,2025,115500.0,9990750.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+110,Data Analyst,Data Analyst,US,Unspecified,Mid-level,2025,98175.0,8492137.5,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+111,Data Analyst,Data Analyst,US,Unspecified,Senior,2025,232000.0,20068000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+112,Data Analyst,Data Analyst,US,Unspecified,Senior,2025,129000.0,11158500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+113,Associate,Other,US,Unspecified,Mid-level,2025,146100.0,12637650.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+114,Associate,Other,US,Unspecified,Mid-level,2025,91500.0,7914750.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+115,Computational Scientist,Other,US,Unspecified,Mid-level,2025,174200.0,15068300.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+116,Computational Scientist,Other,US,Unspecified,Mid-level,2025,109000.0,9428500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+117,Analyst,Data Analyst,US,Unspecified,Senior,2025,85000.0,7352500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+118,Analyst,Data Analyst,US,Unspecified,Senior,2025,70000.0,6055000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+119,AI Scientist,Data Scientist,US,Unspecified,Senior,2025,308000.0,26642000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+120,AI Scientist,Data Scientist,US,Unspecified,Senior,2025,224000.0,19376000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+121,AI Scientist,Data Scientist,CA,Unspecified,Senior,2025,269500.0,23311750.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+122,AI Scientist,Data Scientist,CA,Unspecified,Senior,2025,196000.0,16954000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+123,DataOps Engineer,Other,NL,Unspecified,Entry-level,2025,77722.0,6722953.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+124,Prompt Engineer,Other,US,Unspecified,Mid-level,2025,145400.0,12577100.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+125,Prompt Engineer,Other,US,Unspecified,Mid-level,2025,81600.0,7058400.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+126,Software Engineer,Other,US,Unspecified,Senior,2025,203200.0,17576800.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+127,Software Engineer,Other,US,Unspecified,Senior,2025,162600.0,14064900.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+128,Manager,Data/Analytics Leadership,US,Unspecified,Senior,2025,293000.0,25344500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+129,Manager,Data/Analytics Leadership,US,Unspecified,Senior,2025,213000.0,18424500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+130,Developer,Other,US,Unspecified,Senior,2025,215000.0,18597500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+131,Developer,Other,US,Unspecified,Senior,2025,185000.0,16002500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+132,Data Governance Engineer,Other,CA,Unspecified,Senior,2025,174980.0,15135770.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+133,Data Governance Engineer,Other,CA,Unspecified,Senior,2025,94220.0,8150030.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+134,Analytics Engineer,Analytics Engineer,US,Unspecified,Senior,2025,126000.0,10899000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+135,Analytics Engineer,Analytics Engineer,US,Unspecified,Senior,2025,119000.0,10293500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+136,Analytics Engineer,Analytics Engineer,US,Unspecified,Senior,2025,300000.0,25950000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+137,Analytics Engineer,Analytics Engineer,US,Unspecified,Senior,2025,200000.0,17300000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+138,Analytics Engineer,Analytics Engineer,US,Unspecified,Senior,2025,150000.0,12975000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+139,AI Governance Specialist,AI Engineer,US,Unspecified,Senior,2025,142000.0,12283000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+140,AI Governance Specialist,AI Engineer,US,Unspecified,Senior,2025,86000.0,7439000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+141,Backend Engineer,Other,US,Unspecified,Senior,2025,278250.0,24068625.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+142,Backend Engineer,Other,US,Unspecified,Senior,2025,159000.0,13753500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+143,Software Engineer,Other,US,Unspecified,Senior,2025,255000.0,22057500.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+144,Software Engineer,Other,US,Unspecified,Senior,2025,204000.0,17646000.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+145,Software Engineer,Other,US,Unspecified,Senior,2025,205000.0,17732500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+146,Software Engineer,Other,US,Unspecified,Senior,2025,165000.0,14272500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+147,DevOps Engineer,Other,US,Unspecified,Senior,2025,220000.0,19030000.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+148,DevOps Engineer,Other,US,Unspecified,Senior,2025,210000.0,18165000.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+149,Engineer,Other,US,Unspecified,Senior,2025,200200.0,17317300.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+150,Engineer,Other,US,Unspecified,Senior,2025,178360.0,15428140.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+151,Software Engineer,Other,US,Unspecified,Mid-level,2025,290180.0,25100570.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+152,Software Engineer,Other,US,Unspecified,Mid-level,2025,286859.0,24813303.5,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+153,Systems Engineer,Other,US,Unspecified,Senior,2025,164000.0,14186000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+154,Systems Engineer,Other,US,Unspecified,Senior,2025,111000.0,9601500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+155,Tech Lead,Data/Analytics Leadership,US,Unspecified,Senior,2025,200000.0,17300000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+156,Tech Lead,Data/Analytics Leadership,US,Unspecified,Senior,2025,139000.0,12023500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+157,Analyst,Data Analyst,US,Unspecified,Mid-level,2025,181000.0,15656500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+158,Analyst,Data Analyst,US,Unspecified,Mid-level,2025,126000.0,10899000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+159,Research Scientist,Data Scientist,US,Unspecified,Mid-level,2025,244000.0,21106000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+160,Research Scientist,Data Scientist,US,Unspecified,Mid-level,2025,166000.0,14359000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+161,Solutions Engineer,Other,US,Unspecified,Senior,2025,133750.0,11569375.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+162,Solutions Engineer,Other,US,Unspecified,Senior,2025,95500.0,8260750.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+163,Engineer,Other,US,Unspecified,Senior,2025,234600.0,20292900.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+164,Engineer,Other,US,Unspecified,Senior,2025,170200.0,14722300.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+165,Software Engineer,Other,US,Unspecified,Senior,2025,340000.0,29410000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+166,Software Engineer,Other,US,Unspecified,Senior,2025,286000.0,24739000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+167,Software Engineer,Other,US,Unspecified,Mid-level,2025,215400.0,18632100.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+168,Software Engineer,Other,US,Unspecified,Mid-level,2025,100600.0,8701900.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+169,Systems Engineer,Other,US,Unspecified,Senior,2025,138000.0,11937000.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+170,Systems Engineer,Other,US,Unspecified,Senior,2025,106500.0,9212250.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+171,Software Engineer,Other,US,Unspecified,Senior,2025,220500.0,19073250.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+172,Software Engineer,Other,US,Unspecified,Senior,2025,196000.0,16954000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+173,Systems Engineer,Other,US,Unspecified,Senior,2025,200000.0,17300000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+174,Systems Engineer,Other,US,Unspecified,Senior,2025,150000.0,12975000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+175,Analyst,Data Analyst,FR,Unspecified,Entry-level,2025,74551.0,6448661.5,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+176,Engineer,Other,GB,Unspecified,Mid-level,2025,88607.0,7664505.5,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+177,Engineer,Other,GB,Unspecified,Mid-level,2025,69620.0,6022130.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+178,Associate,Other,CA,Unspecified,Senior,2025,132000.0,11418000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+179,Associate,Other,CA,Unspecified,Senior,2025,82500.0,7136250.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+180,Analyst,Data Analyst,US,Unspecified,Executive,2025,185000.0,16002500.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+181,Analyst,Data Analyst,US,Unspecified,Executive,2025,143000.0,12369500.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+182,Associate,Other,US,Unspecified,Mid-level,2025,72700.0,6288550.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+183,Associate,Other,US,Unspecified,Mid-level,2025,55700.0,4818050.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+185,Engineer,Other,US,Unspecified,Senior,2025,175000.0,15137500.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+186,Engineer,Other,US,Unspecified,Senior,2025,304200.0,26313300.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+187,Engineer,Other,US,Unspecified,Senior,2025,139900.0,12101350.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+188,Engineer,Other,US,Unspecified,Executive,2025,372000.0,32178000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,True
+189,Engineer,Other,US,Unspecified,Executive,2025,248000.0,21452000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+190,Manager,Data/Analytics Leadership,US,Unspecified,Mid-level,2025,170000.0,14705000.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+191,Manager,Data/Analytics Leadership,US,Unspecified,Mid-level,2025,112500.0,9731250.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+192,Engineer,Other,US,Unspecified,Senior,2025,164000.0,14186000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+193,Engineer,Other,US,Unspecified,Senior,2025,111000.0,9601500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+194,Manager,Data/Analytics Leadership,US,Unspecified,Senior,2025,229000.0,19808500.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+195,Manager,Data/Analytics Leadership,US,Unspecified,Senior,2025,156000.0,13494000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+196,Engineer,Other,US,Unspecified,Entry-level,2025,90000.0,7785000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+197,Engineer,Other,US,Unspecified,Entry-level,2025,54000.0,4671000.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+198,Engineer,Other,US,Unspecified,Entry-level,2025,94120.0,8141380.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+199,Engineer,Other,US,Unspecified,Entry-level,2025,90500.0,7828250.0,0.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,On-site,False
+200,Analyst,Data Analyst,CA,Unspecified,Mid-level,2025,69000.0,5968500.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
+201,Analyst,Data Analyst,CA,Unspecified,Mid-level,2025,58000.0,5017000.0,100.0,Medium,Full-time,ai_jobs_net_global,self_reported_actual,Remote,False
