@@ -1,0 +1,150 @@
+{
+  "distribution_shape": {
+    "skewness": 0.447,
+    "excess_kurtosis": -0.16,
+    "plain_language": "Skewness of 0.45 means the distribution has a noticeable right tail (a smaller number of very high earners pulling the average up). Excess kurtosis of -0.16 means the tails are thinner than a normal bell curve -- extreme salaries are not much more common than a bell curve would predict."
+  },
+  "normality_test": {
+    "method": "D'Agostino K^2 (chosen over Shapiro-Wilk because n > 5,000)",
+    "statistic": 2222.21,
+    "p_value": 0.0,
+    "plain_language": "The test rejects the idea that salaries follow a perfect normal bell curve (p < 0.001, as expected for almost any large real-world dataset). This is exactly why the SQL and ML layers use the median and percentiles everywhere instead of assuming a normal distribution."
+  },
+  "anova_tests": {
+    "role_family": {
+      "f_statistic": 699.85,
+      "p_value": 0.0,
+      "plain_language": "Role family has a statistically significant effect on salary (p < 0.001) -- confirms what the SQL premium-analysis queries already show."
+    },
+    "experience_level": {
+      "f_statistic": 1551.84,
+      "p_value": 0.0,
+      "plain_language": "Experience level has an even larger effect on salary than role family (higher F-statistic) -- seniority matters more than which role you're in."
+    }
+  },
+  "remote_vs_onsite_ttest": {
+    "welch_t_statistic": -1.45,
+    "p_value": 0.14586394055905613,
+    "cohens_d_effect_size": -0.013,
+    "remote_mean": 146325.0,
+    "onsite_mean": 147224.0,
+    "plain_language": "No statistically significant market-wide pay difference between remote and on-site roles (p=0.146). Even setting significance aside, Cohen's d=-0.013 is a negligible effect size (below the 0.2 'small effect' rule-of-thumb threshold) -- so this isn't a borderline call, the practical difference is tiny either way. (It does flip sign by individual role family -- see SQL file 04_salary_premium_analysis.sql.)"
+  },
+  "variance_test_levene": {
+    "statistic": 122.79,
+    "p_value": 1.6483278393893234e-28,
+    "remote_std": 62876.0,
+    "onsite_std": 68315.0,
+    "plain_language": "Levene's test rejects the idea that remote and on-site salaries are equally SPREAD OUT (p=0.0000) -- this is a different question from the t-test above, which only compares averages. A significant Levene's result here means one group's pay is more spread out (more unpredictable) than the other's, even if the average pay is similar."
+  },
+  "chi_square_experience_vs_remote": {
+    "chi2_statistic": 1557.38,
+    "degrees_of_freedom": 9,
+    "p_value": 0.0,
+    "cramers_v_effect_size": 0.086,
+    "plain_language": "Experience level and remote-work status ARE associated (p < 0.001), but Cram\u00e9r's V = 0.086 shows the association is weak in practical terms -- statistically real, but not a strong predictive relationship on its own."
+  },
+  "confidence_intervals": {
+    "overall_mean_salary": {
+      "mean": 135951.0,
+      "ci_95_lower": 135406.0,
+      "ci_95_upper": 136496.0
+    },
+    "by_role_family": {
+      "AI Engineer": {
+        "n": 1800,
+        "mean": 141038.0,
+        "ci_95_lower": 137335.0,
+        "ci_95_upper": 144741.0
+      },
+      "Analytics Engineer": {
+        "n": 1187,
+        "mean": 148908.0,
+        "ci_95_lower": 145615.0,
+        "ci_95_upper": 152200.0
+      },
+      "BI Analyst/Developer": {
+        "n": 2331,
+        "mean": 114369.0,
+        "ci_95_lower": 112223.0,
+        "ci_95_upper": 116515.0
+      },
+      "Business Analyst": {
+        "n": 1096,
+        "mean": 45548.0,
+        "ci_95_lower": 42543.0,
+        "ci_95_upper": 48554.0
+      },
+      "Data Analyst": {
+        "n": 11087,
+        "mean": 99744.0,
+        "ci_95_lower": 98744.0,
+        "ci_95_upper": 100744.0
+      },
+      "Data Architect": {
+        "n": 2796,
+        "mean": 161391.0,
+        "ci_95_lower": 158720.0,
+        "ci_95_upper": 164062.0
+      },
+      "Data Engineer": {
+        "n": 7109,
+        "mean": 128408.0,
+        "ci_95_lower": 126744.0,
+        "ci_95_upper": 130071.0
+      },
+      "Data Scientist": {
+        "n": 8807,
+        "mean": 146103.0,
+        "ci_95_lower": 144544.0,
+        "ci_95_upper": 147662.0
+      },
+      "Data/Analytics Leadership": {
+        "n": 6681,
+        "mean": 155006.0,
+        "ci_95_lower": 153176.0,
+        "ci_95_upper": 156837.0
+      },
+      "ML Engineer": {
+        "n": 4026,
+        "mean": 171489.0,
+        "ci_95_lower": 169161.0,
+        "ci_95_upper": 173817.0
+      },
+      "Other": {
+        "n": 21776,
+        "mean": 140567.0,
+        "ci_95_lower": 139592.0,
+        "ci_95_upper": 141543.0
+      },
+      "Product Analytics": {
+        "n": 1396,
+        "mean": 170654.0,
+        "ci_95_lower": 167134.0,
+        "ci_95_upper": 174173.0
+      }
+    },
+    "plain_language": "We're 95% confident the TRUE average market salary (if we could observe every job in the world, not just this sample) falls inside this range. Narrower ranges mean more reliable estimates -- usually because that group has more observations."
+  },
+  "correlation_analysis": {
+    "seniority_rank_vs_salary": {
+      "method": "Pearson",
+      "r": 0.244,
+      "p_value": 0.0,
+      "plain_language": "A moderate positive linear relationship between seniority and pay -- expected, and reassuring as a sanity check on the data."
+    },
+    "cost_of_living_index_vs_salary": {
+      "method": "Spearman (rank-based -- col_index isn't linear with salary)",
+      "r": 0.514,
+      "p_value": 0.0,
+      "plain_language": "Higher cost-of-living countries tend to pay more in nominal USD terms, but the relationship is not perfectly linear, which is why Spearman (rank correlation) is used here instead of Pearson."
+    }
+  },
+  "outlier_analysis": {
+    "iqr_lower_bound": -64450.0,
+    "iqr_upper_bound": 329550.0,
+    "iqr_rule_outlier_count": 1396,
+    "pipeline_percentile_outlier_count": 1439,
+    "plain_language": "The classic IQR rule flags 1,396 rows; the ETL pipeline's 1st/99th percentile rule flags 1,439. They don't have to match exactly -- they're two different, both legitimate, definitions of 'unusual.' See also ml/05_anomaly_detection.py for a third, multivariate definition."
+  }
+}
