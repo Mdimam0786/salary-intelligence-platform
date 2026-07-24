@@ -1,0 +1,33 @@
+{
+  "feature_set": "raw_plus_title",
+  "numeric_cols": [
+    "seniority_rank",
+    "remote_index",
+    "company_scale_score",
+    "work_year",
+    "col_index",
+    "skill_tag_count",
+    "has_ml",
+    "has_ai",
+    "has_cloud",
+    "has_bigdata",
+    "has_bi",
+    "has_nlp_cv",
+    "has_leadership",
+    "has_architecture",
+    "has_analytics",
+    "has_engineering"
+  ],
+  "categorical_cols": [
+    "role_family",
+    "region",
+    "experience_level",
+    "remote_status",
+    "company_size",
+    "employment_type",
+    "measurement_type"
+  ],
+  "high_card_cols": [
+    "job_title_raw"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "contamination_rate": 0.01,
+  "n_rows_scored": 71531,
+  "n_anomalies_flagged": 715,
+  "comparison_with_etl_flag": {
+    "flagged_by_both_methods": 33,
+    "flagged_by_ml_only_multivariate_pattern": 682,
+    "flagged_by_etl_percentile_only": 1406,
+    "plain_language": "33 rows were flagged by both methods -- these are the highest-confidence data-quality candidates. 682 rows look unusual only when several features are considered together (the case a single-column percentile check cannot catch). 1,406 rows have an extreme salary number on their own but otherwise look like a normal combination of features -- e.g. a genuinely very senior, very large-company role, which is unusual in dollar terms but not structurally suspicious."
+  }
+}

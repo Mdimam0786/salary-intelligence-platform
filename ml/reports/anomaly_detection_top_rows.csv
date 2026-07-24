@@ -1,0 +1,51 @@
+record_id,job_title_raw,role_family,country,experience_level,company_size,remote_status,salary_usd,is_salary_outlier,anomaly_score
+70860,Data Scientist,Data Scientist,PL,Executive,Large,Remote,153667.0,False,-0.10374338902167424
+65092,Data Scientist,Data Scientist,RO,Entry-level,Large,Remote,26000.0,False,-0.10179274984690312
+70775,Data Scientist,Data Scientist,MY,Entry-level,Large,Remote,40000.0,False,-0.10103577956062615
+64179,Data Scientist,Data Scientist,ES,Executive,Large,Remote,106666.0,False,-0.09210380336328383
+70977,Machine Learning Engineer,ML Engineer,PL,Mid-level,Large,Remote,46597.0,False,-0.08741724557769848
+70215,Data Scientist,Data Scientist,MX,Mid-level,Large,Remote,30000.0,False,-0.08734461678276684
+70785,Data Scientist,Data Scientist,PL,Mid-level,Large,Remote,33609.0,False,-0.08610784413297323
+38215,Data Scientist,Data Scientist,BR,Mid-level,Large,Remote,31020.0,False,-0.08610784413297323
+70968,Data Scientist,Data Scientist,CL,Mid-level,Large,Remote,40038.0,False,-0.08515654502048375
+70529,Data Scientist,Data Scientist,ID,Mid-level,Large,Remote,53416.0,False,-0.08507583322671286
+70856,Data Scientist,Data Scientist,NG,Mid-level,Large,Remote,50000.0,False,-0.08482907869590794
+68711,Analytics Engineering Manager,Analytics Engineer,GB,Senior,Large,Hybrid,399880.0,True,-0.08426112205877268
+70634,Data Scientist,Data Scientist,MX,Senior,Large,Remote,60000.0,False,-0.08354594893873535
+70291,Lead Machine Learning Engineer,ML Engineer,PT,Senior,Large,Remote,69344.0,False,-0.0794349012393527
+70043,Data Scientist,Data Scientist,ES,Entry-level,Large,Hybrid,27317.0,False,-0.07868815233620252
+70989,Data Scientist,Data Scientist,US,Executive,Large,Remote,325000.0,False,-0.0786811265778008
+56497,Machine Learning Engineer,ML Engineer,BG,Mid-level,Large,Remote,60000.0,False,-0.07723492262414533
+70971,Data Scientist,Data Scientist,ES,Mid-level,Large,Remote,37825.0,False,-0.07689003307256426
+68013,BI Data Analyst,Data Analyst,KE,Entry-level,Small,Remote,50000.0,False,-0.07651807658198562
+18412,Copywriter,Other,KE,Mid-level,Large,Hybrid,100000.0,False,-0.07623803565907572
+69655,Data Scientist,Data Scientist,RO,Mid-level,Large,Hybrid,53984.0,False,-0.07594037104316276
+67751,Machine Learning Engineer,ML Engineer,ES,Mid-level,Large,Remote,38868.0,False,-0.07552793832464932
+64677,AI Engineer,AI Engineer,IT,Entry-level,Large,Hybrid,44444.0,False,-0.07539205933932835
+67712,AI Engineer,AI Engineer,ES,Mid-level,Large,Remote,32811.0,False,-0.07528441323507895
+70843,Head of Data,Data/Analytics Leadership,RU,Executive,Large,Hybrid,230000.0,False,-0.07504450334326263
+66699,AI Research Engineer,AI Engineer,GB,Entry-level,Large,Remote,36940.0,False,-0.07456712653772313
+70615,Machine Learning Engineer,ML Engineer,GB,Entry-level,Large,Remote,35093.0,False,-0.07456712653772313
+70551,Machine Learning Engineer,ML Engineer,GB,Entry-level,Large,Remote,30000.0,False,-0.07432392642923347
+68685,Cloud Data Engineer,Data Engineer,GB,Entry-level,Large,Remote,177177.0,False,-0.074275875979403
+70952,Data Scientist,Data Scientist,HU,Mid-level,Large,Hybrid,35735.0,False,-0.07404376830997395
+70509,Data Analyst,Data Analyst,AR,Entry-level,Large,Remote,50000.0,False,-0.07396580973816347
+68576,Data Scientist,Data Scientist,US,Executive,Large,Remote,300000.0,False,-0.07326882160948645
+69068,Compliance Data Analyst,Data Analyst,NG,Entry-level,Large,Remote,30000.0,False,-0.07318105954919119
+69033,Machine Learning Software Engineer,ML Engineer,ZA,Mid-level,Large,Hybrid,34482.0,False,-0.07285528243504436
+67681,Applied Data Scientist,Data Scientist,IT,Entry-level,Large,Hybrid,29691.0,False,-0.07193299981459
+69185,Data Scientist,Data Scientist,CA,Entry-level,Large,Remote,51861.0,False,-0.07069779908825113
+70773,Data Scientist,Data Scientist,CA,Entry-level,Large,Remote,51081.0,False,-0.07045590772537957
+9815,Director of Engineering,Data/Analytics Leadership,FR,Executive,Large,Hybrid,114446.0,False,-0.07021955669527014
+66505,Data Scientist,Data Scientist,ES,Mid-level,Large,Remote,64781.0,False,-0.0701911762767985
+70760,Data Scientist,Data Scientist,CA,Executive,Large,Hybrid,192037.0,False,-0.06993333661792211
+5842,AI Engineer,AI Engineer,DE,Entry-level,Large,Hybrid,30000.0,False,-0.06920069053281164
+70510,Data Scientist,Data Scientist,BE,Entry-level,Large,Remote,84053.0,False,-0.06913770431223087
+36318,AI Machine Learning Engineer,ML Engineer,ES,Senior,Large,Remote,83684.0,False,-0.0691164811674535
+70788,Research Scientist,Data Scientist,CZ,Mid-level,Large,Hybrid,69999.0,False,-0.06894261252280887
+68184,Data Scientist,Data Scientist,NL,Executive,Large,Hybrid,131721.0,False,-0.06878174060147313
+21693,Data Analysis,Data Analyst,BR,Mid-level,Medium,Remote,400000.0,True,-0.06788856195520843
+68730,Research Scientist,Data Scientist,GB,Mid-level,Large,Hybrid,280000.0,False,-0.06776807642582461
+70909,Data Scientist,Data Scientist,FR,Entry-level,Large,Hybrid,36643.0,False,-0.06754832509568454
+6742,Technical Consultant,Other,PT,Mid-level,Large,Hybrid,30526.0,False,-0.0671994727179347
+67711,Data Scientist,Data Scientist,CZ,Senior,Large,Hybrid,107968.0,False,-0.06718879242839348

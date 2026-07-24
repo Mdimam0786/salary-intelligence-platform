@@ -1,0 +1,56 @@
+feature,mean_abs_shap_value_usd
+title_target_enc__job_title_raw,16014.767912525247
+num__seniority_rank,14248.556773410266
+num__col_index,13442.056687183289
+cat__region_North America,13326.554654963089
+cat__measurement_type_posted_range,2779.795554735828
+cat__measurement_type_self_reported_actual,1037.637123537849
+num__remote_index,1007.5339841262321
+cat__role_family_Data Scientist,891.296443079894
+num__has_engineering,883.014707995109
+cat__region_Europe,759.9779703264687
+cat__experience_level_Senior,728.2742259343197
+num__work_year,718.9177136789926
+cat__company_size_Medium,652.826555825814
+cat__role_family_Other,605.4835244051852
+cat__role_family_Data Analyst,552.194097598137
+cat__remote_status_On-site,472.0853720834677
+cat__experience_level_Entry-level,371.00833633095266
+cat__role_family_ML Engineer,367.5999173880389
+num__has_ml,363.22261466355303
+num__skill_tag_count,350.72756562021925
+num__has_leadership,334.8508385820644
+num__has_bi,293.61623912797364
+num__has_ai,225.69309105506034
+num__has_analytics,225.09383107119407
+cat__role_family_Data Architect,193.94088167146637
+cat__region_APAC,157.03827995385325
+cat__employment_type_Full-time,131.8818470950407
+cat__role_family_Data/Analytics Leadership,120.94164015290227
+cat__role_family_Business Analyst,76.55324967197689
+cat__employment_type_Part-time,70.96240758576215
+num__company_scale_score,68.59392699212026
+cat__role_family_AI Engineer,62.30830563421804
+num__has_architecture,60.22166480803047
+cat__experience_level_Mid-level,59.71471194680765
+cat__region_Other,38.569302930971794
+cat__role_family_Product Analytics,37.42289263130879
+cat__region_LATAM,35.2855461532035
+cat__remote_status_Hybrid,26.476865136974332
+cat__role_family_Data Engineer,23.583788137875132
+num__has_cloud,19.11051694907824
+cat__region_Africa,14.854578703591955
+num__has_nlp_cv,14.530713379569272
+cat__role_family_BI Analyst/Developer,6.929424385706039
+cat__company_size_Small,5.170350953677509
+cat__role_family_Analytics Engineer,4.125408257639868
+cat__region_India,1.9087347383221727
+cat__employment_type_Contract,0.9597496033962012
+num__has_bigdata,0.38949877190912835
+cat__region_Middle East,0.0
+cat__experience_level_Executive,0.0
+cat__remote_status_Remote,0.0
+cat__remote_status_Unknown,0.0
+cat__company_size_Large,0.0
+cat__employment_type_Freelance,0.0
+cat__company_size_Unknown,0.0

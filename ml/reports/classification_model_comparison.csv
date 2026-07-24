@@ -1,0 +1,7 @@
+model,accuracy,f1_macro,f1_weighted,minority_300k_recall,pct_within_one_band
+HistGradientBoostingClassifier,0.3883,0.3128,0.3478,0.0026,75.0
+RandomForestClassifier,0.3849,0.3121,0.3465,0.0026,75.2
+LogisticRegression,0.3899,0.3118,0.3462,0.0,74.9
+LogisticRegression_balanced,0.2902,0.306,0.2955,0.6156,64.0
+HistGradientBoostingClassifier_balanced,0.289,0.3049,0.2876,0.5948,63.1
+RandomForestClassifier_balanced,0.2848,0.3035,0.287,0.5974,63.4

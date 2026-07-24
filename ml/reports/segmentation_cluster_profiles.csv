@@ -1,0 +1,5 @@
+cluster_id,salary_usd,seniority_rank,remote_index,company_scale_score,skill_tag_count,col_index,n_observations,pct_of_total,persona_name,most_common_role_family,most_common_region
+2,148756.2,2.5,0.0,2.0,0.9,96.5,48371,69.0,High-Pay Junior/Mid On-site-Leaning (Small-Company),Other,North America
+1,148299.0,2.6,1.0,2.0,0.9,95.8,13194,18.8,High-Pay Senior Remote-First (Small-Company),Other,North America
+3,139990.6,2.3,0.3,3.0,0.8,94.1,1334,1.9,High-Pay Junior/Mid Remote-First (Big-Company),Data Scientist,North America
+0,26438.8,2.7,0.2,2.0,1.0,29.1,7193,10.3,Standard-Pay Senior Remote-First (Small-Company),Other,India

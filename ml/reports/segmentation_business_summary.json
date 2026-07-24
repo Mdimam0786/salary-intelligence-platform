@@ -1,0 +1,42 @@
+{
+  "k_selected": 4,
+  "personas": [
+    {
+      "cluster_id": 2,
+      "persona_name": "High-Pay Junior/Mid On-site-Leaning (Small-Company)",
+      "n_observations": 48371,
+      "pct_of_total": 69.0,
+      "salary_usd": 148756.2,
+      "most_common_role_family": "Other",
+      "most_common_region": "North America"
+    },
+    {
+      "cluster_id": 1,
+      "persona_name": "High-Pay Senior Remote-First (Small-Company)",
+      "n_observations": 13194,
+      "pct_of_total": 18.8,
+      "salary_usd": 148299.0,
+      "most_common_role_family": "Other",
+      "most_common_region": "North America"
+    },
+    {
+      "cluster_id": 3,
+      "persona_name": "High-Pay Junior/Mid Remote-First (Big-Company)",
+      "n_observations": 1334,
+      "pct_of_total": 1.9,
+      "salary_usd": 139990.6,
+      "most_common_role_family": "Data Scientist",
+      "most_common_region": "North America"
+    },
+    {
+      "cluster_id": 0,
+      "persona_name": "Standard-Pay Senior Remote-First (Small-Company)",
+      "n_observations": 7193,
+      "pct_of_total": 10.3,
+      "salary_usd": 26438.8,
+      "most_common_role_family": "Other",
+      "most_common_region": "India"
+    }
+  ],
+  "business_recommendation": "Use these personas instead of the full 70K+ row dataset when planning pay bands, retention budgets, or hiring campaigns -- design one plan per persona rather than one plan per person. Re-run this script whenever a new data load lands so persona boundaries stay current."
+}

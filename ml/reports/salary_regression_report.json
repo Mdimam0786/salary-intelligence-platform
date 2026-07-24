@@ -1,0 +1,206 @@
+{
+  "model_comparison": {
+    "raw": {
+      "linear_regression": {
+        "rmse": 55244.272159918604,
+        "mae": 43028.8687116103,
+        "mape_pct": 49.29480256473571,
+        "r2": 0.4449130507881245,
+        "cv_r2_mean": 0.4403597129221027,
+        "cv_r2_std": 0.003989659765211281
+      },
+      "ridge": {
+        "rmse": 55244.30446020716,
+        "mae": 43028.86901922191,
+        "mape_pct": 49.29494547245593,
+        "r2": 0.44491240169010304,
+        "cv_r2_mean": 0.4403654671445379,
+        "cv_r2_std": 0.003984036274372262
+      },
+      "random_forest": {
+        "rmse": 54354.87671068405,
+        "mae": 41522.278941712844,
+        "mape_pct": 39.47118735287958,
+        "r2": 0.4626422283184106,
+        "cv_r2_mean": 0.45730732865628476,
+        "cv_r2_std": 0.00390972066521508
+      },
+      "hist_gradient_boosting": {
+        "rmse": 54248.70167837336,
+        "mae": 41404.443941062134,
+        "mape_pct": 39.58870921335782,
+        "r2": 0.4647394920244523,
+        "cv_r2_mean": 0.4605774533128229,
+        "cv_r2_std": 0.003161023790195503
+      }
+    },
+    "engineered": {
+      "linear_regression": {
+        "rmse": 55227.03316606908,
+        "mae": 43000.258521849166,
+        "mape_pct": 49.16556544391658,
+        "r2": 0.44525942687753883,
+        "cv_r2_mean": 0.44049124738860085,
+        "cv_r2_std": 0.004020191173677021
+      },
+      "ridge": {
+        "rmse": 55227.11029646938,
+        "mae": 43000.32751272199,
+        "mape_pct": 49.16598862667982,
+        "r2": 0.4452578773685433,
+        "cv_r2_mean": 0.44049725547335106,
+        "cv_r2_std": 0.004013918091969747
+      },
+      "random_forest": {
+        "rmse": 54178.254007285715,
+        "mae": 41303.26662121551,
+        "mape_pct": 39.113210943369666,
+        "r2": 0.46612877402488506,
+        "cv_r2_mean": 0.4593160681614416,
+        "cv_r2_std": 0.0036296902200340523
+      },
+      "hist_gradient_boosting": {
+        "rmse": 54160.25947247714,
+        "mae": 41293.48480187843,
+        "mape_pct": 39.30310721495019,
+        "r2": 0.46648335056708556,
+        "cv_r2_mean": 0.46233205133725247,
+        "cv_r2_std": 0.0032995093321142137
+      }
+    },
+    "raw_plus_title": {
+      "linear_regression": {
+        "rmse": 54472.186099630344,
+        "mae": 42569.51378462939,
+        "mape_pct": 49.207892184506555,
+        "r2": 0.460320260560955,
+        "cv_r2_mean": 0.45576273361324127,
+        "cv_r2_std": 0.0039209474525098145
+      },
+      "ridge": {
+        "rmse": 54472.257974827946,
+        "mae": 42569.618854904445,
+        "mape_pct": 49.209136299501395,
+        "r2": 0.4603188363620645,
+        "cv_r2_mean": 0.4557683030239004,
+        "cv_r2_std": 0.003917216122890107
+      },
+      "random_forest": {
+        "rmse": 53434.22470872758,
+        "mae": 40831.899623269695,
+        "mape_pct": 38.46981565538536,
+        "r2": 0.480691382618363,
+        "cv_r2_mean": 0.4768087817708639,
+        "cv_r2_std": 0.003666876019655441
+      },
+      "hist_gradient_boosting": {
+        "rmse": 53254.80992600441,
+        "mae": 40630.45976448471,
+        "mape_pct": 38.3892190536907,
+        "r2": 0.4841728674978991,
+        "cv_r2_mean": 0.48078463904397006,
+        "cv_r2_std": 0.002846636964516588
+      }
+    }
+  },
+  "leakage_gap_r2_engineered_vs_raw": 0.0017438585426332587,
+  "title_encoding_gap_r2": 0.019433375473446812,
+  "shipped_feature_set": "raw_plus_title",
+  "tuned_model": {
+    "best_params": {
+      "model__max_iter": 300,
+      "model__max_depth": 8,
+      "model__learning_rate": 0.05,
+      "model__l2_regularization": 0.0
+    },
+    "test_metrics": {
+      "rmse": 53240.416189140204,
+      "mae": 40621.83910558918,
+      "mape_pct": 38.40792227373818,
+      "r2": 0.48445166585056765
+    },
+    "residuals": {
+      "residual_mean": 427.79662887125676,
+      "residual_std": 53238.69744872792,
+      "pct_within_10pct_of_actual": 18.93145017476282,
+      "pct_within_20pct_of_actual": 37.1638490619873
+    }
+  },
+  "top_features": [
+    {
+      "feature": "job_title_raw",
+      "importance_mean": 0.15355692138396726,
+      "importance_std": 0.0010996867848442158
+    },
+    {
+      "feature": "col_index",
+      "importance_mean": 0.12209234045547819,
+      "importance_std": 0.001856575074124362
+    },
+    {
+      "feature": "seniority_rank",
+      "importance_mean": 0.10249036116557124,
+      "importance_std": 0.0013410408041422104
+    },
+    {
+      "feature": "region",
+      "importance_mean": 0.07651887578688425,
+      "importance_std": 0.002058768920836521
+    },
+    {
+      "feature": "measurement_type",
+      "importance_mean": 0.02295989031658996,
+      "importance_std": 0.0002536890144347014
+    },
+    {
+      "feature": "role_family",
+      "importance_mean": 0.010532871258066531,
+      "importance_std": 0.0005733235172851055
+    },
+    {
+      "feature": "work_year",
+      "importance_mean": 0.0038194876116254273,
+      "importance_std": 9.386575380759993e-05
+    },
+    {
+      "feature": "remote_index",
+      "importance_mean": 0.0024454383490898346,
+      "importance_std": 2.3966117218645015e-05
+    },
+    {
+      "feature": "employment_type",
+      "importance_mean": 0.00234369481396642,
+      "importance_std": 0.0004487143538299988
+    },
+    {
+      "feature": "experience_level",
+      "importance_mean": 0.002105482303239555,
+      "importance_std": 0.00036720178485801695
+    },
+    {
+      "feature": "has_engineering",
+      "importance_mean": 0.0019542659327056455,
+      "importance_std": 0.000251738924673724
+    },
+    {
+      "feature": "company_size",
+      "importance_mean": 0.0017397104165078892,
+      "importance_std": 0.00025657422030945804
+    },
+    {
+      "feature": "has_bi",
+      "importance_mean": 0.0009779081862977639,
+      "importance_std": 0.00018679308156718105
+    },
+    {
+      "feature": "remote_status",
+      "importance_mean": 0.0008177052532003145,
+      "importance_std": 0.00015849113179591364
+    },
+    {
+      "feature": "skill_tag_count",
+      "importance_mean": 0.0007160722428671829,
+      "importance_std": 0.0001708494287387718
+    }
+  ]
+}

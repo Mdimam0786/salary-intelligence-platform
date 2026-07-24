@@ -1,0 +1,73 @@
+{
+  "example_input": {
+    "seniority_rank": 3.0,
+    "remote_index": 0.0,
+    "company_scale_score": 2.0,
+    "work_year": 2025,
+    "col_index": 100,
+    "skill_tag_count": 1,
+    "has_ml": 0,
+    "has_ai": 0,
+    "has_cloud": 0,
+    "has_bigdata": 0,
+    "has_bi": 0,
+    "has_nlp_cv": 0,
+    "has_leadership": 0,
+    "has_architecture": 0,
+    "has_analytics": 1,
+    "has_engineering": 0,
+    "role_family": "Data Analyst",
+    "region": "North America",
+    "experience_level": "Senior",
+    "remote_status": "On-site",
+    "company_size": "Medium",
+    "employment_type": "Full-time",
+    "measurement_type": "self_reported_actual",
+    "job_title_raw": "Analyst"
+  },
+  "model_base_value_usd": 136043.0,
+  "final_predicted_salary_usd": 131499.0,
+  "top_10_contributing_features": [
+    {
+      "feature": "title_target_enc__job_title_raw",
+      "shap_value_usd": -29256.0
+    },
+    {
+      "feature": "num__seniority_rank",
+      "shap_value_usd": 11695.0
+    },
+    {
+      "feature": "num__col_index",
+      "shap_value_usd": 8737.0
+    },
+    {
+      "feature": "cat__region_North America",
+      "shap_value_usd": 6124.0
+    },
+    {
+      "feature": "num__has_engineering",
+      "shap_value_usd": -1563.0
+    },
+    {
+      "feature": "cat__measurement_type_posted_range",
+      "shap_value_usd": 1532.0
+    },
+    {
+      "feature": "cat__role_family_Data Analyst",
+      "shap_value_usd": -1383.0
+    },
+    {
+      "feature": "num__has_analytics",
+      "shap_value_usd": -896.0
+    },
+    {
+      "feature": "cat__role_family_Data Scientist",
+      "shap_value_usd": -599.0
+    },
+    {
+      "feature": "cat__measurement_type_self_reported_actual",
+      "shap_value_usd": 552.0
+    }
+  ],
+  "plain_language": "The model starts from an average baseline of about $136,043 for any observation, then this one person's specific features push the prediction up or down until it lands at $131,499. The table above shows which features pushed it up (positive) and which pushed it down (negative), in dollar terms, for this exact row."
+}
