@@ -1,0 +1,45 @@
+// ============================================================
+// 03_ranking_and_topn.dax
+// Dynamic ranking, dynamic Top-N, and dynamic KPI switching.
+// Mirrors Phase 3 SQL file 02_ranking_and_topn.sql.
+// ============================================================
+
+// ---- Dynamic ranking of countries by median salary ----
+Country Rank by Salary =
+RANKX(
+    ALL(dim_geography[country]),
+    CALCULATE([Median Salary]),
+    ,
+    DESC,
+    DENSE
+)
+
+Role Rank by Salary =
+RANKX(
+    ALL(dim_role_family[role_family]),
+    CALCULATE([Median Salary]),
+    ,
+    DESC,
+    DENSE
+)
+
+// ---- Dynamic Top-N slicer support ----
+// Add a disconnected "Top N" table (values 3, 5, 10, 20) and a matching
+// Top N Selected measure, then use this pattern to drive a Top-N visual:
+Top N Selected = SELECTEDVALUE('Top N'[Value], 10)
+
+Is In Top N (Country) =
+VAR CurrentRank = [Country Rank by Salary]
+RETURN
+    IF(CurrentRank <= [Top N Selected], 1, 0)
+
+// ---- Dynamic KPI switching (Field Parameter pattern) ----
+// Create a Field Parameter table "KPI Selector" with entries:
+//   ("Median Salary", [Median Salary], 0)
+//   ("Average Salary", [Average Salary], 1)
+//   ("Market Health Index", [Market Health Index], 2)
+//   ("YoY Growth %", [YoY Growth %], 3)
+// Power BI generates the parameter table and a matching measure
+// automatically when you use "New Field Parameter" from the modeling tab --
+// the card visual then swaps its whole KPI based on the slicer selection.
+Selected KPI Value = SELECTEDVALUE('KPI Selector'[KPI Selector])

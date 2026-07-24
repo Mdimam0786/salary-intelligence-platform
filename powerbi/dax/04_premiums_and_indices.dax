@@ -1,0 +1,67 @@
+// ============================================================
+// 04_premiums_and_indices.dax
+// Salary/skill/remote premiums, country competitiveness index, demand
+// score, market score. Mirrors Phase 3 SQL file 04_salary_premium_analysis.sql
+// and reuses the exact Phase 5 feature-store columns where possible so the
+// BI number and the ML feature never drift apart.
+// ============================================================
+
+// ---- Remote work premium (role-sliced, per the Phase 4 EDA finding that
+// pooled remote-vs-onsite is NOT significant -- always slice by role) ----
+Median Salary (Remote) =
+CALCULATE([Median Salary], dim_remote_status[remote_status] = "Remote")
+
+Median Salary (On-site) =
+CALCULATE([Median Salary], dim_remote_status[remote_status] = "On-site")
+
+Remote Premium % =
+DIVIDE([Median Salary (Remote)] - [Median Salary (On-site)], [Median Salary (On-site)])
+
+// ---- Experience/seniority premium ----
+Median Salary (Entry) =
+CALCULATE([Median Salary], dim_experience[experience_level] = "Entry-level")
+
+Median Salary (Executive) =
+CALCULATE([Median Salary], dim_experience[experience_level] = "Executive")
+
+Career Growth Score (DAX) =
+DIVIDE([Median Salary (Executive)], [Median Salary (Entry)])
+// Cross-check this against data/features/role_career_growth_scores.csv
+// (Phase 5) -- they should match; if they don't, the outlier-exclusion
+// filter or the grain differs somewhere and needs to be reconciled.
+
+// ---- Company-size premium ----
+Median Salary (Large Co) =
+CALCULATE([Median Salary], dim_company_size[company_size] = "Large")
+
+Median Salary (Small Co) =
+CALCULATE([Median Salary], dim_company_size[company_size] = "Small")
+
+Company Size Premium % =
+DIVIDE([Median Salary (Large Co)] - [Median Salary (Small Co)], [Median Salary (Small Co)])
+
+// ---- Country competitiveness index (matches Phase 3 SQL Q41/Q54 and the
+// Phase 5 feature-store `market_competitiveness_index` column) ----
+Global Median Salary (Role) =
+CALCULATE([Median Salary], ALL(dim_geography))
+
+Market Competitiveness Index =
+DIVIDE([Median Salary], [Global Median Salary (Role)]) * 100
+
+// ---- Demand score (headcount share within year, matches Phase 5) ----
+Max Headcount This Year =
+VAR CurrentYear = SELECTEDVALUE(dim_year[work_year])
+VAR RoleHeadcounts =
+    ADDCOLUMNS(
+        ALL(dim_role_family[role_family]),
+        "@n", CALCULATE([Total Observations (Clean)], dim_year[work_year] = CurrentYear)
+    )
+RETURN
+    MAXX(RoleHeadcounts, [@n])
+
+Demand Score =
+DIVIDE([Total Observations (Clean)], [Max Headcount This Year]) * 100
+
+// ---- Market Opportunity Index (mirrors Phase 3 SQL Q78 / Phase 5 feature) ----
+Market Opportunity Index =
+[Headcount YoY Growth %] * 50 + [YoY Growth %] * 50

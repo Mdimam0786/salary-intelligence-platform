@@ -1,0 +1,60 @@
+// ============================================================
+// 01_base_measures.dax
+// Foundational measures every other measure in this pack builds on.
+// Table names assume dims/fact imported from the salary_dw Postgres schema
+// with their native names (dim_role_family, dim_geography, fact_salary, ...).
+// If Power BI auto-prefixes with the schema, adjust table refs accordingly.
+// ============================================================
+
+// ---- Row counts ----
+Total Observations = COUNTROWS(fact_salary)
+
+Total Observations (Clean) =
+CALCULATE([Total Observations], fact_salary[is_salary_outlier] = FALSE)
+
+Outlier Count = [Total Observations] - [Total Observations (Clean)]
+
+Outlier % =
+DIVIDE([Outlier Count], [Total Observations])
+
+// ---- Core salary measures (median-first, per Phase 4 EDA: skewness=0.447) ----
+Median Salary =
+CALCULATE(
+    MEDIAN(fact_salary[salary_usd]),
+    fact_salary[is_salary_outlier] = FALSE
+)
+
+Average Salary =
+CALCULATE(
+    AVERAGE(fact_salary[salary_usd]),
+    fact_salary[is_salary_outlier] = FALSE
+)
+
+P25 Salary =
+CALCULATE(
+    PERCENTILEX.INC(fact_salary, fact_salary[salary_usd], 0.25),
+    fact_salary[is_salary_outlier] = FALSE
+)
+
+P75 Salary =
+CALCULATE(
+    PERCENTILEX.INC(fact_salary, fact_salary[salary_usd], 0.75),
+    fact_salary[is_salary_outlier] = FALSE
+)
+
+P90 Salary =
+CALCULATE(
+    PERCENTILEX.INC(fact_salary, fact_salary[salary_usd], 0.90),
+    fact_salary[is_salary_outlier] = FALSE
+)
+
+IQR Salary = [P75 Salary] - [P25 Salary]
+
+StdDev Salary =
+CALCULATE(
+    STDEVX.P(fact_salary, fact_salary[salary_usd]),
+    fact_salary[is_salary_outlier] = FALSE
+)
+
+// Mean vs median gap: a live, on-canvas skew indicator (ties back to Phase 4)
+Skew Indicator = DIVIDE([Average Salary] - [Median Salary], [StdDev Salary])

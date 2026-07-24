@@ -1,0 +1,58 @@
+// ============================================================
+// 02_time_intelligence.dax
+// Mirrors Phase 3 SQL file 03_trends_yoy_and_moving_average.sql -- the DAX
+// and SQL numbers should always agree; if they don't, one of them has a bug.
+// work_year is a plain integer (2020-2025), not a real date column, so
+// standard DATEADD time intelligence doesn't apply -- these measures use
+// explicit ALL()/FILTER() patterns instead.
+// ============================================================
+
+// ---- YoY growth ----
+Median Salary PY =
+VAR CurrentYear = SELECTEDVALUE(dim_year[work_year])
+RETURN
+    CALCULATE(
+        [Median Salary],
+        FILTER(ALL(dim_year), dim_year[work_year] = CurrentYear - 1)
+    )
+
+YoY Growth % =
+DIVIDE([Median Salary] - [Median Salary PY], [Median Salary PY])
+
+Headcount PY =
+VAR CurrentYear = SELECTEDVALUE(dim_year[work_year])
+RETURN
+    CALCULATE(
+        [Total Observations (Clean)],
+        FILTER(ALL(dim_year), dim_year[work_year] = CurrentYear - 1)
+    )
+
+Headcount YoY Growth % =
+DIVIDE([Total Observations (Clean)] - [Headcount PY], [Headcount PY])
+
+// ---- Moving average (3-year trailing window on median salary) ----
+Median Salary 3Y Moving Avg =
+VAR CurrentYear = SELECTEDVALUE(dim_year[work_year])
+VAR YearsWindow =
+    FILTER(ALL(dim_year), dim_year[work_year] <= CurrentYear && dim_year[work_year] > CurrentYear - 3)
+RETURN
+    AVERAGEX(YearsWindow, CALCULATE([Median Salary]))
+
+// ---- Hiring velocity proxy (observation-count growth; no real posting-date data exists) ----
+Hiring Velocity Index =
+VAR Growth = [Headcount YoY Growth %]
+RETURN
+    IF(ISBLANK(Growth), BLANK(), ROUND(Growth * 100, 1))
+
+// ---- Market Health Index (mirrors Phase 3 SQL Q73 exactly -- same weights,
+// so the Executive Overview KPI card and the SQL report never silently diverge) ----
+Market Health Index =
+VAR HeadcountGrowthClamped = MAX(MIN([Headcount YoY Growth %] * 100, 50), -50)
+VAR SalaryGrowthClamped = MAX(MIN([YoY Growth %] * 100, 50), -50)
+VAR PctRemote =
+    DIVIDE(
+        CALCULATE([Total Observations], dim_remote_status[remote_status] = "Remote"),
+        [Total Observations]
+    ) * 100
+RETURN
+    HeadcountGrowthClamped * 0.4 + SalaryGrowthClamped * 0.4 + PctRemote * 0.2

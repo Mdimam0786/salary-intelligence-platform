@@ -1,0 +1,41 @@
+// ============================================================
+// 05_market_share_and_variance.dax
+// Market share / contribution %, and variance (actual vs. budget-style
+// comparison, here used as actual vs. global benchmark).
+// ============================================================
+
+// ---- Headcount market share (e.g. what % of all observations does this
+// role_family / country represent) ----
+Headcount Market Share % =
+DIVIDE([Total Observations (Clean)], CALCULATE([Total Observations (Clean)], ALL(dim_role_family)))
+
+Headcount Market Share % (Country) =
+DIVIDE([Total Observations (Clean)], CALCULATE([Total Observations (Clean)], ALL(dim_geography)))
+
+// ---- Contribution to total salary "pool" (illustrative -- salary isn't
+// additive like revenue, so frame this as "share of total comp mass",
+// useful for a Treemap, not as a literal dollar contribution) ----
+Total Salary Pool = CALCULATE(SUM(fact_salary[salary_usd]), fact_salary[is_salary_outlier] = FALSE)
+
+Salary Pool Contribution % =
+DIVIDE([Total Salary Pool], CALCULATE([Total Salary Pool], ALL(dim_role_family)))
+
+// ---- Variance: this slice's median vs. the overall (unsliced) median ----
+Variance vs Overall Median =
+[Median Salary] - CALCULATE([Median Salary], ALL(dim_role_family), ALL(dim_geography), ALL(dim_experience))
+
+Variance vs Overall Median % =
+DIVIDE(
+    [Variance vs Overall Median],
+    CALCULATE([Median Salary], ALL(dim_role_family), ALL(dim_geography), ALL(dim_experience))
+)
+
+// ---- Variance vs a specific benchmark country (parameterize BenchmarkCountry
+// via a disconnected slicer table for a "compare to X" dashboard interaction) ----
+Benchmark Country Median =
+VAR BenchmarkCountry = SELECTEDVALUE('Benchmark Country Selector'[Country], "US")
+RETURN
+    CALCULATE([Median Salary], ALL(dim_geography), dim_geography[country] = BenchmarkCountry)
+
+Variance vs Benchmark Country % =
+DIVIDE([Median Salary] - [Benchmark Country Median], [Benchmark Country Median])

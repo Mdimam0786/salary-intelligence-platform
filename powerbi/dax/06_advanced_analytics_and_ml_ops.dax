@@ -1,0 +1,102 @@
+// ============================================================
+// 06_advanced_analytics_and_ml_ops.dax
+// Salary bands, company/employment intelligence, and ML ops measures.
+// Mirrors SQL files 09_salary_bands_pivoting_cohorts.sql,
+// 10_company_and_employment_intelligence.sql, and
+// 11_market_benchmarking_advanced.sql -- same bucket boundaries, same
+// column names, so the SQL number and the Power BI number for the same
+// question always match.
+// ============================================================
+
+// ---- Salary band (matches SQL Q81's CASE WHEN boundaries exactly) ----
+Salary Band =
+SWITCH(
+    TRUE(),
+    fact_salary[salary_usd] < 50000, "1. Under 50K",
+    fact_salary[salary_usd] < 100000, "2. 50K - 100K",
+    fact_salary[salary_usd] < 150000, "3. 100K - 150K",
+    fact_salary[salary_usd] < 200000, "4. 150K - 200K",
+    "5. 200K+"
+)
+// Add this as a calculated COLUMN on fact_salary (not a measure) -- it
+// needs to exist per-row before it can be sliced/grouped in a visual.
+
+Band Headcount =
+CALCULATE([Total Observations (Clean)])
+// Used with 'Salary Band' on a visual's axis -- Power BI's own implicit
+// row context does the grouping, so this measure is deliberately just a
+// thin wrapper for readability in the visual's field list.
+
+Band % of Total =
+DIVIDE([Band Headcount], CALCULATE([Total Observations (Clean)], ALL(fact_salary[Salary Band])))
+
+// ---- Company-size intelligence (mirrors SQL file 10) ----
+Median Salary (Medium Co) =
+CALCULATE([Median Salary], dim_company_size[company_size] = "Medium")
+
+Company Size Pay Variability % =
+// Coefficient of variation -- same formula as SQL Q105. High = pay is
+// spread out and less predictable at this company size; low = tight
+// and consistent.
+DIVIDE(
+    CALCULATE(STDEV.P(fact_salary[salary_usd])),
+    [Median Salary]
+) * 100
+
+Contract vs Full-Time Gap % =
+VAR FullTimeMedian = CALCULATE([Median Salary], dim_employment_type[employment_type] = "Full-time")
+VAR ContractMedian = CALCULATE([Median Salary], dim_employment_type[employment_type] = "Contract")
+RETURN DIVIDE(ContractMedian - FullTimeMedian, FullTimeMedian)
+
+Remote Adoption % (by Company Size) =
+DIVIDE(
+    CALCULATE([Total Observations (Clean)], dim_remote_status[remote_status] = "Remote"),
+    [Total Observations (Clean)]
+)
+
+// ---- Market benchmarking (mirrors SQL file 11) ----
+Salary Z-Score =
+// Flags how many standard deviations THIS row's salary sits from its own
+// role family's average -- built as a calculated column on fact_salary
+// since it needs per-row context, not a single aggregate.
+VAR RoleAvg = CALCULATE([Average Salary], ALLEXCEPT(fact_salary, dim_role_family))
+VAR RoleStdev = CALCULATE(STDEV.P(fact_salary[salary_usd]), ALLEXCEPT(fact_salary, dim_role_family))
+RETURN DIVIDE(fact_salary[salary_usd] - RoleAvg, RoleStdev)
+
+IQR Lower Bound =
+VAR Q1 = PERCENTILEX.INC(fact_salary, fact_salary[salary_usd], 0.25)
+VAR Q3 = PERCENTILEX.INC(fact_salary, fact_salary[salary_usd], 0.75)
+RETURN Q1 - 1.5 * (Q3 - Q1)
+
+IQR Upper Bound =
+VAR Q1 = PERCENTILEX.INC(fact_salary, fact_salary[salary_usd], 0.25)
+VAR Q3 = PERCENTILEX.INC(fact_salary, fact_salary[salary_usd], 0.75)
+RETURN Q3 + 1.5 * (Q3 - Q1)
+
+95% CI Lower =
+[Average Salary] - 1.96 * DIVIDE(CALCULATE(STDEV.P(fact_salary[salary_usd])), SQRT([Total Observations (Clean)]))
+
+95% CI Upper =
+[Average Salary] + 1.96 * DIVIDE(CALCULATE(STDEV.P(fact_salary[salary_usd])), SQRT([Total Observations (Clean)]))
+
+// ---- ML ops measures (read from imported ml/reports/*.csv, *.json) ----
+// These four expect small supporting tables imported via Power Query,
+// NOT computed from fact_salary directly -- the underlying numbers come
+// from the actual trained models (ml/04-06), not recomputed inside DAX,
+// so the BI page and the model report can never silently drift apart.
+//   - Import ml/reports/segmentation_cluster_profiles.csv as 'Segments'
+//   - Import ml/reports/anomaly_detection_report.json (flattened) as 'AnomalyStats'
+//   - Import ml/reports/shap_feature_importance.csv as 'SHAPImportance'
+
+Persona Count =
+DISTINCTCOUNT(Segments[persona_name])
+
+ML-Flagged Anomaly Count =
+SUM(AnomalyStats[n_anomalies_flagged])
+
+Top SHAP Feature =
+// Returns the single highest-impact feature name for a simple KPI card
+CALCULATE(
+    FIRSTNONBLANK(SHAPImportance[feature], 1),
+    TOPN(1, SHAPImportance, SHAPImportance[mean_abs_shap_value_usd], DESC)
+)
